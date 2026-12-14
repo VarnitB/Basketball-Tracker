@@ -1,0 +1,20 @@
+names:
+- Ball
+- Hoop
+- Period
+- Player
+- Ref
+- Shot Clock
+- Team Name
+- Team Points
+- Time Remaining
+nc: 9
+roboflow:
+  license: CC BY 4.0
+  project: basketball-players-fy4c2
+  url: https://universe.roboflow.com/roboflow-universe-projects/basketball-players-fy4c2/dataset/25
+  version: 25
+  workspace: roboflow-universe-projects
+test: ../test/images
+train: Basketball-Players-25/train/images
+val: Basketball-Players-25/valid/images
